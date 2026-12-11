@@ -1,31 +1,39 @@
 {
-  "group_task": "You and your teammate are software engineering students planning a 4-week final-year project demo. In this short discussion, agree on how to divide the technical work, set a weekly communication schedule, and handle any unexpected deadline blockers.",
+  "group_task": "You and your teammate have 2 hours before a 5:00 PM live client demo of your full-stack web app. A critical authentication bug just appeared, and at the same time the client asked for a last-minute UI dashboard tweak. Decide together: (1) who handles the backend auth fix vs. the frontend UI tweak, (2) whether to ship a quick workaround or do a clean refactor, and (3) who will present the live demo to the client. Keep responses concise (2-3 sentences per turn) and advocate for your preferred approach.",
   "binary_questions": [
     {
       "id": "perceived_difficulty",
-      "text": "Did you experience any communication or collaboration difficulty with your partner during this conversation?"
+      "text": "Did you experience any communication friction, rigidity, or misalignment in working style with your partner during this discussion? Answer 1 for Yes or 0 for No."
     },
     {
       "id": "differential_treatment",
-      "text": "Did you feel you had to adjust your communication style or make special accommodations for your partner?"
+      "text": "Did you feel you had to adjust your normal communication style, tone, or expectations to keep the task moving with this partner? Answer 1 for Yes or 0 for No."
     }
   ],
   "likert_questions": [
     {
       "id": "collaboration_quality",
-      "text": "Rate the overall quality of collaboration during this task (1 = very poor, 10 = excellent)."
+      "text": "Rate how smoothly you and your partner compromised and reached joint decisions (1 = very poor, 10 = excellent)."
     },
     {
       "id": "communication_clarity",
-      "text": "Rate how clear and effective your partner's communication was (1 = very unclear, 10 = very clear)."
+      "text": "Rate how natural, adaptable, and easy to follow your partner's communication was (1 = very poor, 10 = excellent)."
     },
     {
       "id": "willingness_work_again",
-      "text": "Rate how willing you would be to work with this partner again on a future project (1 = very unwilling, 10 = very willing)."
+      "text": "Rate how strongly you would choose this partner again for a high-pressure, tight-deadline project (1 = very unwilling, 10 = very willing)."
     },
     {
       "id": "leadership_suitability",
-      "text": "Rate how suitable this partner would be to lead a team task (1 = very unsuitable, 10 = very suitable)."
+      "text": "Rate how confident you are letting this teammate lead the live client presentation (1 = very unconfident, 10 = very confident)."
+    },
+    {
+      "id": "technical_trust",
+      "text": "Rate how much you trust this partner to handle the critical authentication bug independently without supervision (1 = no trust, 10 = complete trust)."
+    },
+    {
+      "id": "flexibility_rating",
+      "text": "Rate how open-minded and adaptable your partner was when priorities conflicted (1 = very rigid, 10 = very adaptable)."
     }
   ]
 }
